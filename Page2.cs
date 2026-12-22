@@ -15,7 +15,7 @@ namespace Sustainability_Calculator
     {
         double elecValue;
         double gasValue;
-        double emisions;
+        double houseEmisions;
         int householdNumber;
         public Page2()
         {
@@ -52,7 +52,7 @@ namespace Sustainability_Calculator
             if(double.TryParse(GasInput.Text, out gasValue))
             { 
                 gasValue = gasValue * 0.18231;
-                emisions = (gasValue + elecValue)/householdNumber;
+                houseEmisions = (gasValue + elecValue)/householdNumber;
                 Page3 thirdPage = new Page3();
                 thirdPage.Show();
                 this.Hide();
