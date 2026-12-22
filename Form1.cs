@@ -21,5 +21,12 @@ namespace Sustainability_Calculator
         {
 
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Page2 SecondPage = new Page2();
+            SecondPage.Show();
+            this.Hide();
+        }
     }
 }
