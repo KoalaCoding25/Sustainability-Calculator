@@ -70,6 +70,12 @@
     <Compile Include="Page4.Designer.cs">
       <DependentUpon>Page4.cs</DependentUpon>
     </Compile>
+    <Compile Include="Page5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Page5.Designer.cs">
+      <DependentUpon>Page5.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">
@@ -80,6 +86,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Page3.resx">
       <DependentUpon>Page3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Page4.resx">
+      <DependentUpon>Page4.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

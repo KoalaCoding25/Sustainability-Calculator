@@ -33,7 +33,7 @@ namespace Sustainability_Calculator
 
         private void validateCar()
         {
-            {
+            
                 if (double.TryParse(carInput.Text, out carValue))
                 {
                     carValue = carValue * 0.16591;
@@ -41,7 +41,7 @@ namespace Sustainability_Calculator
                 }
                 else
                 { MessageBox.Show("Please enter a valid distance traveled by car"); }
-            }
+           
         }
 
         private void validateBus()
