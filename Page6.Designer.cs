@@ -28,12 +28,72 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.label1 = new System.Windows.Forms.Label();
+            this.waterLabel = new System.Windows.Forms.Label();
+            this.waterInput = new System.Windows.Forms.TextBox();
+            this.Page6Next = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // label1
+            // 
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(335, 22);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(556, 71);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Sustainability Calculator";
+            // 
+            // waterLabel
+            // 
+            this.waterLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.waterLabel.ForeColor = System.Drawing.Color.White;
+            this.waterLabel.Location = new System.Drawing.Point(339, 232);
+            this.waterLabel.Name = "waterLabel";
+            this.waterLabel.Size = new System.Drawing.Size(552, 56);
+            this.waterLabel.TabIndex = 1;
+            this.waterLabel.Text = "Please enter your households yearly water usage in m^3";
+            // 
+            // waterInput
+            // 
+            this.waterInput.Location = new System.Drawing.Point(344, 302);
+            this.waterInput.Name = "waterInput";
+            this.waterInput.Size = new System.Drawing.Size(547, 22);
+            this.waterInput.TabIndex = 2;
+            // 
+            // Page6Next
+            // 
+            this.Page6Next.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Page6Next.Location = new System.Drawing.Point(545, 453);
+            this.Page6Next.Name = "Page6Next";
+            this.Page6Next.Size = new System.Drawing.Size(127, 51);
+            this.Page6Next.TabIndex = 3;
+            this.Page6Next.Text = "Next";
+            this.Page6Next.UseVisualStyleBackColor = true;
+            this.Page6Next.Click += new System.EventHandler(this.Page6Next_Click);
+            // 
+            // Page6
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.BackColor = System.Drawing.Color.Green;
+            this.ClientSize = new System.Drawing.Size(1193, 631);
+            this.Controls.Add(this.Page6Next);
+            this.Controls.Add(this.waterInput);
+            this.Controls.Add(this.waterLabel);
+            this.Controls.Add(this.label1);
+            this.Name = "Page6";
             this.Text = "Page6";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label waterLabel;
+        private System.Windows.Forms.TextBox waterInput;
+        private System.Windows.Forms.Button Page6Next;
     }
 }
