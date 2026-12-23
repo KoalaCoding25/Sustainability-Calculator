@@ -108,6 +108,9 @@
     <EmbeddedResource Include="Page6.resx">
       <DependentUpon>Page6.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Page7.resx">
+      <DependentUpon>Page7.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>

@@ -55,6 +55,8 @@ namespace Sustainability_Calculator
                 houseEmisions = (gasValue + elecValue)/householdNumber;
                 Page6 sixthpage = new Page6();
                 sixthpage.houseOcc = householdNumber;
+                Page7 seventhPage = new Page7();
+                seventhPage.houseEmmissions = houseEmisions;
                 Page3 thirdPage = new Page3();
                 thirdPage.Show();
                 this.Hide();

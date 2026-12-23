@@ -27,7 +27,9 @@ namespace Sustainability_Calculator
             {
                 houseWaterValue = houseWaterValue * 1000;
                 waterValue = houseWaterValue / (houseOcc * 365);
+                
                 Page7 seventhPage = new Page7();
+                seventhPage.waterValue = waterValue;
                 seventhPage.Show();
                 this.Hide();
             }

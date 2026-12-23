@@ -22,7 +22,9 @@ namespace Sustainability_Calculator
         {
             if (int.TryParse(dietInput.Text, out dietValue))
             {
-               Page5 fithPage = new Page5();
+                Page7 seventhPage = new Page7();
+                seventhPage.dietValue = dietValue;
+                Page5 fithPage = new Page5();
                 fithPage.Show();
                 this.Hide();
             }

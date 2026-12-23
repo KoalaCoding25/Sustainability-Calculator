@@ -50,6 +50,8 @@ namespace Sustainability_Calculator
             {
                 busValue = busValue * 0.10151;
                 transportEmisions = carValue + busValue;
+                Page7 seventhPage = new Page7();
+                seventhPage.transportEmmisions = transportEmisions;
                 Page4 fourthPage = new Page4();
                 fourthPage.Show();
                 this.Hide();

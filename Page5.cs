@@ -44,6 +44,8 @@ namespace Sustainability_Calculator
             {
                 recWasteValue = recWasteValue * 52;
                 recRate = recWasteValue / genWasteValue;
+                Page7 seventhPage = new Page7();
+                seventhPage.recRate = recRate;
                 Page6 sithPage = new Page6();
                 sithPage.Show();
                 this.Hide();
