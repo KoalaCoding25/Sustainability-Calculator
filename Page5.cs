@@ -17,6 +17,10 @@ namespace Sustainability_Calculator
         double wasteValue;
 
         double recRate;
+        public int houseOcc { get; set; }
+        public double houseEmmisions { get; set; }
+        public double transportEmmisions { get; set; }
+        public int dietValue { get; set; }
         public Page5()
         {
             InitializeComponent();
@@ -24,7 +28,7 @@ namespace Sustainability_Calculator
 
         private void page5Next_Click(object sender, EventArgs e)
         {
-
+            validateGenWaste();
         }
 
         private void validateGenWaste()
@@ -43,11 +47,14 @@ namespace Sustainability_Calculator
             if (double.TryParse(recWasteInput.Text, out recWasteValue))
             {
                 recWasteValue = recWasteValue * 52;
-                recRate = recWasteValue / genWasteValue;
-                Page7 seventhPage = new Page7();
-                seventhPage.recRate = recRate;
-                Page6 sithPage = new Page6();
-                sithPage.Show();
+                recRate = genWasteValue / recWasteValue;
+                Page6 sixthPage = new Page6();
+                sixthPage.houseOcc = houseOcc;
+                sixthPage.houseEmmisions = houseEmmisions;
+                sixthPage.transportEmmisions = transportEmmisions;
+                sixthPage.dietValue = dietValue;
+                sixthPage.recRate = recRate;
+                sixthPage.Show();
                 this.Hide();
             }
             else

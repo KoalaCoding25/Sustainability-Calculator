@@ -16,6 +16,10 @@ namespace Sustainability_Calculator
         double busValue;
         double transportEmisions;
 
+        public int houseOcc { get; set; }
+
+        public double houseEmmisions { get; set; }
+
         public Page3()
         {
             InitializeComponent();
@@ -28,7 +32,7 @@ namespace Sustainability_Calculator
 
         private void Page3Next_Click(object sender, EventArgs e)
         {
-
+            validateCar();
         }
 
         private void validateCar()
@@ -50,9 +54,10 @@ namespace Sustainability_Calculator
             {
                 busValue = busValue * 0.10151;
                 transportEmisions = carValue + busValue;
-                Page7 seventhPage = new Page7();
-                seventhPage.transportEmmisions = transportEmisions;
                 Page4 fourthPage = new Page4();
+                fourthPage.houseOcc = houseOcc;
+                fourthPage.houseEmmisions = houseEmmisions;
+                fourthPage.transportEmmisions = transportEmisions;
                 fourthPage.Show();
                 this.Hide();
             }

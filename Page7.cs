@@ -13,14 +13,14 @@ namespace Sustainability_Calculator
 {
     public partial class Page7 : Form
     {
-        public double houseEmmissions;
-        public double transportEmmisions;
+        public double houseEmmissions { get; set; }
+        public double transportEmmisions { get; set; }
 
-        public int dietValue;
+        public int dietValue { get; set; }
 
-        public double recRate;
+        public double recRate { get; set; }
 
-        public double waterValue;
+        public double waterValue { get; set; }
         public Page7()
         {
             InitializeComponent();
@@ -50,7 +50,7 @@ namespace Sustainability_Calculator
                 recScore = 100;
             recLabel.Text = "Your score for recycling rate is : " + recScore;
 
-            foodScore = (dietValue / 10) * 100;
+            foodScore = (10 / dietValue) * 100;
             if (foodScore > 100)
                 foodScore = 100;
             foodLabel.Text = "Your score for dietry consumption is : " + foodScore;
@@ -58,7 +58,7 @@ namespace Sustainability_Calculator
             waterScore = Math.Round((120 / waterValue) * 100, 2);
             if (waterScore > 100)
                 waterScore = 100;
-            energyLabel.Text = "Your score for water usage is : " + waterScore;
+            waterLabel.Text = "Your score for water usage is : " + waterScore;
 
             ovrScore = (energyScore + transportScore + recScore + foodScore + waterScore) / 5;
             ovrLabel.Text = "Your overall sustainability score is : " + ovrScore;

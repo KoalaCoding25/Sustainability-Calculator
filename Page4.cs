@@ -13,6 +13,9 @@ namespace Sustainability_Calculator
     public partial class Page4 : Form
     {
         int dietValue;
+        public int houseOcc { get; set; }
+        public double houseEmmisions { get; set; }
+        public double transportEmmisions { get; set; }
         public Page4()
         {
             InitializeComponent();
@@ -22,9 +25,11 @@ namespace Sustainability_Calculator
         {
             if (int.TryParse(dietInput.Text, out dietValue))
             {
-                Page7 seventhPage = new Page7();
-                seventhPage.dietValue = dietValue;
                 Page5 fithPage = new Page5();
+                fithPage.houseOcc = houseOcc;
+                fithPage.houseEmmisions = houseEmmisions;
+                fithPage.transportEmmisions= transportEmmisions;
+                fithPage.dietValue = dietValue;
                 fithPage.Show();
                 this.Hide();
             }

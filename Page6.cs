@@ -16,6 +16,10 @@ namespace Sustainability_Calculator
         double waterValue;
 
         public int houseOcc {  get; set; }
+        public double houseEmmisions { get; set; }
+        public double transportEmmisions { get; set; }
+        public int dietValue { get; set; }
+        public double recRate { get; set; }
         public Page6()
         {
             InitializeComponent();
@@ -30,6 +34,10 @@ namespace Sustainability_Calculator
                 
                 Page7 seventhPage = new Page7();
                 seventhPage.waterValue = waterValue;
+                seventhPage.houseEmmissions = houseEmmisions;
+                seventhPage.transportEmmisions = transportEmmisions;
+                seventhPage.dietValue = dietValue;
+                seventhPage.recRate = recRate;
                 seventhPage.Show();
                 this.Hide();
             }
